@@ -1,0 +1,61 @@
+{
+"skeleton": {
+	"hash": "Lh1fbK0v5mI",
+	"spine": "4.2.43",
+	"x": -100.5,
+	"y": -12.9,
+	"width": 201,
+	"height": 224,
+	"images": "",
+	"audio": "./audio"
+},
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "GameCharacter-04", "bone": "root", "attachment": "GameCharacter-22" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"GameCharacter-04": {
+				"GameCharacter-22": { "y": 99.1, "width": 201, "height": 224 },
+				"GameCharacter-23": { "y": 97.74, "width": 204, "height": 217 },
+				"GameCharacter-24": { "y": 112.84, "width": 201, "height": 251 }
+			}
+		}
+	}
+],
+"animations": {
+	"Hit": {
+		"slots": {
+			"GameCharacter-04": {
+				"attachment": [
+					{ "name": "GameCharacter-23" },
+					{ "time": 0.2667, "name": "GameCharacter-24" },
+					{ "time": 2.6667, "name": "GameCharacter-24" }
+				]
+			}
+		}
+	},
+	"Idle": {
+		"slots": {
+			"GameCharacter-04": {
+				"attachment": [
+					{ "name": "GameCharacter-22" }
+				]
+			}
+		}
+	},
+	"Move": {
+		"slots": {
+			"GameCharacter-04": {
+				"attachment": [
+					{ "name": "GameCharacter-22" }
+				]
+			}
+		}
+	}
+}
+}

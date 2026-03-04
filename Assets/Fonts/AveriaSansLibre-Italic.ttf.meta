@@ -1,0 +1,26 @@
+fileFormatVersion: 2
+guid: 7ef080e564cf4664aa9da0b2bfa19133
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Averia Sans Libre
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 0be9b4958096fcf4ab84d74c8a5d163b, type: 3}
+  - {fileID: 12800000, guid: e463f14f8100dc342a86f03210a432f1, type: 3}
+  - {fileID: 12800000, guid: 3cf69ba2b23a35a45944b3c1c1138fcd, type: 3}
+  - {fileID: 12800000, guid: b09433108e2cb4f4c9dab2f3a78a068e, type: 3}
+  - {fileID: 12800000, guid: 848592e6ae32d69438b520a0f2cccf72, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

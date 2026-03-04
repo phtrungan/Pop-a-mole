@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\Phtrungan\\Games Dev\\Pop a mole\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49352253-031C-76D2-707D-825B2A4971C4}|Assembly-CSharp.csproj|G:\\Phtrungan\\Games Dev\\Pop a mole\\assets\\scripts\\character\\charactera5\\fsm_charactera5_skillstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49352253-031C-76D2-707D-825B2A4971C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\character\\charactera5\\fsm_charactera5_skillstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49352253-031C-76D2-707D-825B2A4971C4}|Assembly-CSharp.csproj|G:\\Phtrungan\\Games Dev\\Pop a mole\\assets\\scripts\\character\\charactera5\\bombeffect\\fsm_bombeffect_explodestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49352253-031C-76D2-707D-825B2A4971C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\character\\charactera5\\bombeffect\\fsm_bombeffect_explodestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49352253-031C-76D2-707D-825B2A4971C4}|Assembly-CSharp.csproj|g:\\phtrungan\\games dev\\pop a mole\\assets\\scripts\\character\\charactera2\\fsm_charactera2_idlestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49352253-031C-76D2-707D-825B2A4971C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\character\\charactera2\\fsm_charactera2_idlestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49352253-031C-76D2-707D-825B2A4971C4}|Assembly-CSharp.csproj|G:\\Phtrungan\\Games Dev\\Pop a mole\\assets\\scripts\\ingame\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49352253-031C-76D2-707D-825B2A4971C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ingame\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49352253-031C-76D2-707D-825B2A4971C4}|Assembly-CSharp.csproj|G:\\Phtrungan\\Games Dev\\Pop a mole\\assets\\scripts\\character\\charactercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49352253-031C-76D2-707D-825B2A4971C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\character\\charactercontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49352253-031C-76D2-707D-825B2A4971C4}|Assembly-CSharp.csproj|G:\\Phtrungan\\Games Dev\\Pop a mole\\assets\\scripts\\character\\charactera5\\bombeffect\\bombeffect_control.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49352253-031C-76D2-707D-825B2A4971C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\character\\charactera5\\bombeffect\\bombeffect_control.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49352253-031C-76D2-707D-825B2A4971C4}|Assembly-CSharp.csproj|G:\\Phtrungan\\Games Dev\\Pop a mole\\assets\\scripts\\character\\charactera5\\bombeffect\\fsm_bombeffect_disappearstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49352253-031C-76D2-707D-825B2A4971C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\character\\charactera5\\bombeffect\\fsm_bombeffect_disappearstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49352253-031C-76D2-707D-825B2A4971C4}|Assembly-CSharp.csproj|G:\\Phtrungan\\Games Dev\\Pop a mole\\assets\\scripts\\character\\charactera5\\bombeffect\\fsm_bombeffect_smokestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49352253-031C-76D2-707D-825B2A4971C4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\character\\charactera5\\bombeffect\\fsm_bombeffect_smokestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FSM_CharacterA2_IdleState.cs",
+              "DocumentMoniker": "G:\\Phtrungan\\Games Dev\\Pop a mole\\Assets\\Scripts\\Character\\CharacterA2\\FSM_CharacterA2_IdleState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Character\\CharacterA2\\FSM_CharacterA2_IdleState.cs",
+              "ToolTip": "G:\\Phtrungan\\Games Dev\\Pop a mole\\Assets\\Scripts\\Character\\CharacterA2\\FSM_CharacterA2_IdleState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Character\\CharacterA2\\FSM_CharacterA2_IdleState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-20T13:21:56.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "G:\\Phtrungan\\Games Dev\\Pop a mole\\Assets\\Scripts\\InGame\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\InGame\\GameManager.cs",
+              "ToolTip": "G:\\Phtrungan\\Games Dev\\Pop a mole\\Assets\\Scripts\\InGame\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\InGame\\GameManager.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAwwBIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T14:28:44.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CharacterControl.cs",
+              "DocumentMoniker": "G:\\Phtrungan\\Games Dev\\Pop a mole\\Assets\\Scripts\\Character\\CharacterControl.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Character\\CharacterControl.cs",
+              "ToolTip": "G:\\Phtrungan\\Games Dev\\Pop a mole\\Assets\\Scripts\\Character\\CharacterControl.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Character\\CharacterControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T14:07:09.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BombEffect_Control.cs",
+              "DocumentMoniker": "G:\\Phtrungan\\Games Dev\\Pop a mole\\Assets\\Scripts\\Character\\CharacterA5\\BombEffect\\BombEffect_Control.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Character\\CharacterA5\\BombEffect\\BombEffect_Control.cs",
+              "ToolTip": "G:\\Phtrungan\\Games Dev\\Pop a mole\\Assets\\Scripts\\Character\\CharacterA5\\BombEffect\\BombEffect_Control.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Character\\CharacterA5\\BombEffect\\BombEffect_Control.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T13:32:03.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FSM_CharacterA5_SkillState.cs",
+              "DocumentMoniker": "G:\\Phtrungan\\Games Dev\\Pop a mole\\Assets\\Scripts\\Character\\CharacterA5\\FSM_CharacterA5_SkillState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Character\\CharacterA5\\FSM_CharacterA5_SkillState.cs",
+              "ToolTip": "G:\\Phtrungan\\Games Dev\\Pop a mole\\Assets\\Scripts\\Character\\CharacterA5\\FSM_CharacterA5_SkillState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Character\\CharacterA5\\FSM_CharacterA5_SkillState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T14:17:47.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FSM_BombEffect_ExplodeState.cs",
+              "DocumentMoniker": "G:\\Phtrungan\\Games Dev\\Pop a mole\\Assets\\Scripts\\Character\\CharacterA5\\BombEffect\\FSM_BombEffect_ExplodeState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Character\\CharacterA5\\BombEffect\\FSM_BombEffect_ExplodeState.cs",
+              "ToolTip": "G:\\Phtrungan\\Games Dev\\Pop a mole\\Assets\\Scripts\\Character\\CharacterA5\\BombEffect\\FSM_BombEffect_ExplodeState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Character\\CharacterA5\\BombEffect\\FSM_BombEffect_ExplodeState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T13:50:54.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FSM_BombEffect_SmokeState.cs",
+              "DocumentMoniker": "G:\\Phtrungan\\Games Dev\\Pop a mole\\Assets\\Scripts\\Character\\CharacterA5\\BombEffect\\FSM_BombEffect_SmokeState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Character\\CharacterA5\\BombEffect\\FSM_BombEffect_SmokeState.cs",
+              "ToolTip": "G:\\Phtrungan\\Games Dev\\Pop a mole\\Assets\\Scripts\\Character\\CharacterA5\\BombEffect\\FSM_BombEffect_SmokeState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Character\\CharacterA5\\BombEffect\\FSM_BombEffect_SmokeState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T13:54:25.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FSM_BombEffect_DisappearState.cs",
+              "DocumentMoniker": "G:\\Phtrungan\\Games Dev\\Pop a mole\\Assets\\Scripts\\Character\\CharacterA5\\BombEffect\\FSM_BombEffect_DisappearState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Character\\CharacterA5\\BombEffect\\FSM_BombEffect_DisappearState.cs",
+              "ToolTip": "G:\\Phtrungan\\Games Dev\\Pop a mole\\Assets\\Scripts\\Character\\CharacterA5\\BombEffect\\FSM_BombEffect_DisappearState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Character\\CharacterA5\\BombEffect\\FSM_BombEffect_DisappearState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T13:55:15.223Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

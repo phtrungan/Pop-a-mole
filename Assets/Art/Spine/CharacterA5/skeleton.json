@@ -1,0 +1,130 @@
+{
+"skeleton": {
+	"hash": "ctcBvMMktko",
+	"spine": "4.2.43",
+	"x": -85,
+	"y": -4.9,
+	"width": 170,
+	"height": 208,
+	"images": "",
+	"audio": "./audio"
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "hands", "parent": "root" },
+	{ "name": "bomb", "parent": "root" },
+	{ "name": "Body", "parent": "root" }
+],
+"slots": [
+	{ "name": "GameCharacter-04", "bone": "Body", "attachment": "GameCharacter-13" },
+	{ "name": "GameCharacter-28", "bone": "bomb" },
+	{ "name": "GameCharacter-27", "bone": "hands" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"GameCharacter-04": {
+				"GameCharacter-13": { "y": 99.1, "width": 170, "height": 208 },
+				"GameCharacter-14": { "y": 97.74, "width": 204, "height": 194 },
+				"GameCharacter-15": { "y": 112.84, "width": 172, "height": 257 }
+			},
+			"GameCharacter-27": {
+				"GameCharacter-27": { "y": 35, "width": 166, "height": 67 }
+			},
+			"GameCharacter-28": {
+				"GameCharacter-28": { "y": 80, "width": 123, "height": 173 },
+				"GameCharacter-38": { "y": 80, "width": 124, "height": 177 }
+			}
+		}
+	}
+],
+"animations": {
+	"Hit": {
+		"slots": {
+			"GameCharacter-04": {
+				"attachment": [
+					{ "name": "GameCharacter-14" },
+					{ "time": 0.2667, "name": "GameCharacter-15" },
+					{ "time": 2.6667, "name": "GameCharacter-15" }
+				]
+			}
+		}
+	},
+	"Idle": {
+		"slots": {
+			"GameCharacter-04": {
+				"attachment": [
+					{ "name": "GameCharacter-13" }
+				]
+			}
+		}
+	},
+	"Move": {
+		"slots": {
+			"GameCharacter-04": {
+				"attachment": [
+					{ "name": "GameCharacter-13" }
+				]
+			}
+		}
+	},
+	"Skill": {
+		"slots": {
+			"GameCharacter-04": {
+				"rgba": [
+					{ "time": 0.6667, "color": "ffffffff" },
+					{ "time": 1.6667, "color": "ffffff00" }
+				]
+			},
+			"GameCharacter-27": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.6667, "color": "ffffffff" },
+					{ "time": 1.6667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "GameCharacter-27" }
+				]
+			},
+			"GameCharacter-28": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.6667, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "name": "GameCharacter-28" },
+					{ "time": 1.6667, "name": "GameCharacter-38" },
+					{ "time": 1.9 },
+					{ "time": 2.1333, "name": "GameCharacter-38" },
+					{ "time": 2.3667 },
+					{ "time": 2.6, "name": "GameCharacter-38" },
+					{ "time": 2.8333 },
+					{ "time": 3.8333 }
+				]
+			}
+		},
+		"bones": {
+			"hands": {
+				"translate": [
+					{ "y": -70 },
+					{ "time": 0.6667, "y": -6.72 },
+					{ "time": 1.6667, "y": -320.12 }
+				]
+			},
+			"bomb": {
+				"translate": [
+					{ "y": -184.77 },
+					{ "time": 0.6667, "y": 2 }
+				]
+			},
+			"Body": {
+				"translate": [
+					{ "time": 0.6667 },
+					{ "time": 1.6667, "y": -320 }
+				]
+			}
+		}
+	}
+}
+}

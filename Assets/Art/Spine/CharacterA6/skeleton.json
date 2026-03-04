@@ -1,0 +1,108 @@
+{
+"skeleton": {
+	"hash": "4yvfJJa3Who",
+	"spine": "4.2.43",
+	"x": -85.5,
+	"y": -4.9,
+	"width": 171,
+	"height": 208,
+	"images": "",
+	"audio": "./audio"
+},
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "GameCharacter-04", "bone": "root", "attachment": "GameCharacter-16" },
+	{ "name": "GameCharacter-25", "bone": "root" },
+	{ "name": "GameCharacter-29", "bone": "root" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"GameCharacter-04": {
+				"GameCharacter-16": { "y": 99.1, "width": 171, "height": 208 },
+				"GameCharacter-17": { "y": 97.74, "width": 171, "height": 208 },
+				"GameCharacter-18": { "y": 112.84, "width": 174, "height": 240 }
+			},
+			"GameCharacter-25": {
+				"GameCharacter-25": { "x": 13.44, "y": 73.41, "width": 162, "height": 156 }
+			},
+			"GameCharacter-29": {
+				"GameCharacter-29": { "x": -5.17, "y": 83.75, "width": 216, "height": 202 },
+				"GameCharacter-30": { "y": 73.41, "width": 232, "height": 248 },
+				"GameCharacter-31": { "y": 86.86, "width": 293, "height": 287 }
+			}
+		}
+	}
+],
+"animations": {
+	"Hit": {
+		"slots": {
+			"GameCharacter-04": {
+				"attachment": [
+					{ "name": "GameCharacter-17" },
+					{ "time": 0.2667, "name": "GameCharacter-18" },
+					{ "time": 2.6667, "name": "GameCharacter-18" }
+				]
+			}
+		}
+	},
+	"Idle": {
+		"slots": {
+			"GameCharacter-04": {
+				"attachment": [
+					{ "name": "GameCharacter-16" }
+				]
+			}
+		}
+	},
+	"Move": {
+		"slots": {
+			"GameCharacter-04": {
+				"attachment": [
+					{ "name": "GameCharacter-16" }
+				]
+			}
+		}
+	},
+	"Skill": {
+		"slots": {
+			"GameCharacter-04": {
+				"attachment": [
+					{ "time": 0.0333, "name": "GameCharacter-17" },
+					{ "time": 0.2333 }
+				]
+			},
+			"GameCharacter-25": {
+				"attachment": [
+					{ "time": 0.3667, "name": "GameCharacter-25" }
+				]
+			},
+			"GameCharacter-29": {
+				"attachment": [
+					{ "time": 0.2333, "name": "GameCharacter-29" },
+					{ "time": 0.3667, "name": "GameCharacter-30" },
+					{ "time": 0.4667, "name": "GameCharacter-31" },
+					{ "time": 0.5667 }
+				]
+			}
+		}
+	},
+	"Transform": {
+		"slots": {
+			"GameCharacter-04": {
+				"attachment": [
+					{}
+				]
+			},
+			"GameCharacter-25": {
+				"attachment": [
+					{ "name": "GameCharacter-25" }
+				]
+			}
+		}
+	}
+}
+}

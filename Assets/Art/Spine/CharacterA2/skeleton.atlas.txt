@@ -1,0 +1,11 @@
+skeleton.png
+size:401,401
+filter:Linear,Linear
+pma:true
+GameCharacter-05
+bounds:2,148,177,251
+GameCharacter-07
+bounds:181,192,211,207
+GameCharacter-10
+bounds:181,17,173,218
+rotate:90

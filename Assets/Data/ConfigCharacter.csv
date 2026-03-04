@@ -1,0 +1,9 @@
+﻿charID,name,prefab,avatar,hp,peakTime,count
+1,Mouse,CharacterA1,CharacterA1,3,3,1
+2,Mouse Hat,CharacterA2,CharacterA2,2,2,2
+3,Mouse Fake,CharacterA3,CharacterA3,1,3,3
+4,Mouse Helmet,CharacterA4,CharacterA4,2,1,2
+5,Mouse Scientist,CharacterA5,CharacterA5,1,3,3
+6,Mouse Ninja,CharacterA6,CharacterA6,1,4,3
+7,Mouse God,CharacterA7,CharacterA7,1,3,3
+8,Rabbit,CharacterB1,CharacterB1,1,3,0

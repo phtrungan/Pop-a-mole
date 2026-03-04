@@ -1,0 +1,135 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5d742901f94bcd42b53f1383268c3db, type: 3}
+  m_Name: ConfigMission
+  m_EditorClassIdentifier: 
+  records:
+  - id: 1
+    name: State - 1
+    scenceName: Ingame
+    avatar: 1
+    mouseNumberID: 5;5;5;5
+    moustTarget: 10
+    roundTime: 3
+    experience: 100
+    goldReward: 1
+    expReward: 10
+    energyPay: 1
+    ticketReward: 0
+  - id: 2
+    name: State - 2
+    scenceName: Ingame
+    avatar: 2
+    mouseNumberID: 1;1;1;1;1;2
+    moustTarget: 20
+    roundTime: 6
+    experience: 200
+    goldReward: 1
+    expReward: 15
+    energyPay: 1
+    ticketReward: 0
+  - id: 3
+    name: State - 3
+    scenceName: Ingame
+    avatar: 3
+    mouseNumberID: 1;1;1;1;2;2
+    moustTarget: 30
+    roundTime: 9
+    experience: 300
+    goldReward: 1
+    expReward: 20
+    energyPay: 1
+    ticketReward: 0
+  - id: 4
+    name: State - 4
+    scenceName: Ingame
+    avatar: 4
+    mouseNumberID: 1;1;1;2;2;2
+    moustTarget: 40
+    roundTime: 12
+    experience: 400
+    goldReward: 1
+    expReward: 25
+    energyPay: 1
+    ticketReward: 0
+  - id: 5
+    name: State - 5
+    scenceName: Ingame
+    avatar: 5
+    mouseNumberID: 1;1;1;2;2;2
+    moustTarget: 50
+    roundTime: 15
+    experience: 500
+    goldReward: 1
+    expReward: 30
+    energyPay: 1
+    ticketReward: 0
+  - id: 6
+    name: State - 6
+    scenceName: Ingame
+    avatar: 6
+    mouseNumberID: 1;1;1;2;2;2
+    moustTarget: 60
+    roundTime: 18
+    experience: 600
+    goldReward: 1
+    expReward: 35
+    energyPay: 1
+    ticketReward: 0
+  - id: 7
+    name: State - 7
+    scenceName: Ingame
+    avatar: 7
+    mouseNumberID: 1;1;1;2;2;2
+    moustTarget: 70
+    roundTime: 21
+    experience: 700
+    goldReward: 1
+    expReward: 40
+    energyPay: 1
+    ticketReward: 0
+  - id: 8
+    name: State - 8
+    scenceName: Ingame
+    avatar: 8
+    mouseNumberID: 1;1;1;2;2;2
+    moustTarget: 80
+    roundTime: 24
+    experience: 800
+    goldReward: 1
+    expReward: 45
+    energyPay: 1
+    ticketReward: 0
+  - id: 9
+    name: State - 9
+    scenceName: Ingame
+    avatar: 9
+    mouseNumberID: 1;1;1;2;2;2
+    moustTarget: 90
+    roundTime: 27
+    experience: 900
+    goldReward: 1
+    expReward: 50
+    energyPay: 1
+    ticketReward: 0
+  - id: 10
+    name: State - 10
+    scenceName: Ingame
+    avatar: 10
+    mouseNumberID: 1;1;1;2;2;2
+    moustTarget: 100
+    roundTime: 30
+    experience: 1000
+    goldReward: 1
+    expReward: 55
+    energyPay: 1
+    ticketReward: 0

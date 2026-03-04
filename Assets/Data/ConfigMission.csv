@@ -1,0 +1,11 @@
+﻿id,name,scenceName,avatar,mouseNumberID,moustTarget,roundTime,experience,goldReward,expReward,ticketReward
+1,State - 1,Ingame,1,5;5;5;5,10,3,100,1,10,1
+2,State - 2,Ingame,2,1;1;1;1;1;2,20,6,200,1,15,1
+3,State - 3,Ingame,3,1;1;1;1;2;2,30,9,300,1,20,1
+4,State - 4,Ingame,4,1;1;1;2;2;2,40,12,400,1,25,1
+5,State - 5,Ingame,5,1;1;1;2;2;2,50,15,500,1,30,1
+6,State - 6,Ingame,6,1;1;1;2;2;2,60,18,600,1,35,1
+7,State - 7,Ingame,7,1;1;1;2;2;2,70,21,700,1,40,1
+8,State - 8,Ingame,8,1;1;1;2;2;2,80,24,800,1,45,1
+9,State - 9,Ingame,9,1;1;1;2;2;2,90,27,900,1,50,1
+10,State - 10,Ingame,10,1;1;1;2;2;2,100,30,1000,1,55,1

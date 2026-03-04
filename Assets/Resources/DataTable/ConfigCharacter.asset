@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abef84cbe2c498142b4fb953a512c1b5, type: 3}
+  m_Name: ConfigCharacter
+  m_EditorClassIdentifier: 
+  records:
+  - charID: 1
+    name: Mouse
+    prefab: CharacterA1
+    avatar: CharacterA1
+    hp: 3
+    peakTime: 3
+    count: 1
+  - charID: 2
+    name: Mouse Hat
+    prefab: CharacterA2
+    avatar: CharacterA2
+    hp: 2
+    peakTime: 2
+    count: 2
+  - charID: 3
+    name: Mouse Fake
+    prefab: CharacterA3
+    avatar: CharacterA3
+    hp: 1
+    peakTime: 3
+    count: 3
+  - charID: 4
+    name: Mouse Helmet
+    prefab: CharacterA4
+    avatar: CharacterA4
+    hp: 2
+    peakTime: 1
+    count: 2
+  - charID: 5
+    name: Mouse Scientist
+    prefab: CharacterA5
+    avatar: CharacterA5
+    hp: 1
+    peakTime: 3
+    count: 3
+  - charID: 6
+    name: Mouse Ninja
+    prefab: CharacterA6
+    avatar: CharacterA6
+    hp: 1
+    peakTime: 4
+    count: 3
+  - charID: 7
+    name: Mouse God
+    prefab: CharacterA7
+    avatar: CharacterA7
+    hp: 1
+    peakTime: 3
+    count: 3
+  - charID: 8
+    name: Rabbit
+    prefab: CharacterB1
+    avatar: CharacterB1
+    hp: 1
+    peakTime: 3
+    count: 0

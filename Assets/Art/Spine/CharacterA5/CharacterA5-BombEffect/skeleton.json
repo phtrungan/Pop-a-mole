@@ -1,0 +1,83 @@
+{
+"skeleton": {
+	"hash": "FWp4H1QWOuc",
+	"spine": "4.2.43",
+	"x": -54,
+	"y": -55,
+	"width": 108,
+	"height": 110,
+	"images": "",
+	"audio": "./audio"
+},
+"bones": [
+	{ "name": "root" }
+],
+"slots": [
+	{ "name": "Effect", "bone": "root", "attachment": "GameCharacter-32" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"Effect": {
+				"GameCharacter-32": { "width": 108, "height": 110 },
+				"GameCharacter-33": { "width": 158, "height": 158 },
+				"GameCharacter-34": { "width": 216, "height": 195 },
+				"GameCharacter-35": { "width": 222, "height": 190 },
+				"GameCharacter-39": { "width": 213, "height": 195 },
+				"GameCharacter-40": { "width": 348, "height": 419 },
+				"GameCharacter-41": { "width": 438, "height": 514 },
+				"GameCharacter-42": { "width": 469, "height": 510 },
+				"GameCharacter-43": { "width": 497, "height": 506 },
+				"GameCharacter-44": { "width": 517, "height": 546 },
+				"GameCharacter-45": { "width": 558, "height": 513 },
+				"GameCharacter-46": { "width": 528, "height": 368 },
+				"GameCharacter-47": { "width": 495, "height": 301 }
+			}
+		}
+	}
+],
+"animations": {
+	"Disappear": {
+		"slots": {
+			"Effect": {
+				"attachment": [
+					{ "name": "GameCharacter-42" },
+					{ "time": 0.1667, "name": "GameCharacter-43" },
+					{ "time": 0.3333, "name": "GameCharacter-44" },
+					{ "time": 0.5, "name": "GameCharacter-45" },
+					{ "time": 0.6667, "name": "GameCharacter-46" },
+					{ "time": 0.8333, "name": "GameCharacter-47" },
+					{ "time": 1 },
+					{ "time": 1.1667 }
+				]
+			}
+		}
+	},
+	"Explode": {
+		"slots": {
+			"Effect": {
+				"attachment": [
+					{ "time": 0.3333, "name": "GameCharacter-33" },
+					{ "time": 0.6667, "name": "GameCharacter-34" },
+					{ "time": 1, "name": "GameCharacter-35" },
+					{ "time": 1.3333, "name": "GameCharacter-39" },
+					{ "time": 1.6667, "name": "GameCharacter-40" },
+					{ "time": 2, "name": "GameCharacter-41" },
+					{ "time": 2.3333, "name": "GameCharacter-42" },
+					{ "time": 2.8333, "name": "GameCharacter-42" }
+				]
+			}
+		}
+	},
+	"Smoke": {
+		"slots": {
+			"Effect": {
+				"attachment": [
+					{ "name": "GameCharacter-42" }
+				]
+			}
+		}
+	}
+}
+}
